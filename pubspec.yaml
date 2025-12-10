@@ -1,0 +1,42 @@
+name: selfspace
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Use a range for better compatibility
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  lottie: ^3.1.2
+  shared_preferences: ^2.2.2
+  fl_chart: ^0.64.0
+  intl: ^0.18.1
+  # --- MODIFICATION: Added versions for your packages ---
+  provider: ^6.1.2
+  audioplayers: ^6.0.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+# --- MODIFICATION: Moved the icon configuration to its own section ---
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.jpg"
